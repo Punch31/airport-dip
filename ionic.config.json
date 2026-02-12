@@ -1,0 +1,7 @@
+{
+  "name": "diploma",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

@@ -1,0 +1,54 @@
+.input{
+    font-size: 300;
+}
+
+ion-item{
+    --background:#120fd8;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.header{
+    margin-top: 20px;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.subtitle{
+    color: gray;
+    font-size: 0.9rem;
+}
+
+.title{
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-shadow: 0 0 20px white
+}
+
+
+.signinLink{
+    display: flex;
+    margin: auto;
+    flex-direction: row;
+    align-content: center;
+    position: absolute;
+    justify-content: center;
+    left: 0;
+    bottom: 0;
+    width: 80%;
+    right: 0;
+
+    p{
+        font-size:0,9rem;
+    }
+    text-decoration: none;
+}
+
+ion-content {
+    
+    --background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                  url('https://media.cntraveller.com/photos/66d04b87248a6a9d26a371e3/3:2/w_5616,h_3744,c_limit/istanbul%20airport-GettyImages-667122978.jpg') 
+                  no-repeat center center / cover !important;
+
+    --padding-top: 80px;
+}

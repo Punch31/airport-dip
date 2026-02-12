@@ -1,0 +1,38 @@
+
+
+<ion-content [fullscreen]="true">
+  <div class="header">
+   <h2 class="title">Welcome Back</h2>
+   <p class="subTitle">Sign in to access your account</p>
+  </div>
+
+  <form>
+    <div class="ion-padding">
+      <ion-item>
+        <ion-input placeholder="username" class="input"></ion-input>
+        <ion-icon name="mail-outline"></ion-icon>
+      </ion-item>
+      <ion-item>
+        <ion-input [type]="passwordType" placeholder="password" class="input"></ion-input>
+        
+        <ion-icon 
+          [name]="passwordIcon" 
+          slot="end" 
+          (click)="togglePassword()" 
+          style="cursor: pointer;">
+        </ion-icon>
+      </ion-item>
+      <div class="forgotPassword">
+        <a [routerLink]="['/reset-password']" style="color:#19a9fc"> Forgot password?</a>
+      </div>
+   <div class="signupLink">
+    <p> New member?<a style="color:#19a9fc" [routerLink]="['/signup']">Signup now</a></p>
+   </div>
+  </div>
+  <ion-fab vertical="bottom" horizontal="end" style="margin-bottom:30px ;">
+    <ion-fab-button [routerLink]="['/home']">
+      <ion-icon name="chevron-forward"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+  </form>
+</ion-content>

@@ -1,0 +1,64 @@
+.input{
+    font-size: 300;
+}
+
+ion-item{
+    color: #ffffff;
+    --background:#120fd8;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.header{
+    margin-top: 100px;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.subtitle{
+    color: grey;
+    font-size: 0.9rem;
+}
+
+.title{
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-shadow: 0 0 20px white
+}
+
+.signupLink{
+    display: flex;
+    margin: auto;
+    flex-direction: row;
+    align-content: center;
+    position: absolute;
+    justify-content: center;
+    left: 0;
+    bottom: 0;
+    width: 80%;
+    right: 0;
+
+    p{
+        font-size:0,9rem;
+    }
+    text-decoration: none;
+}
+
+.forgotPassword{
+    display: flex;
+    justify-content: flex-end;
+    a{
+        font-weight: 400;
+        font-size: 0.8rem;
+        text-decoration: none; 
+    }
+}
+
+ion-content {
+    
+    --background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                  url('https://www.arup.com/globalassets/images/services/planning/airport-planning/plane-at-an-airport-terminal-airport-planning-hero.jpg?width=1840&quality=80') 
+                  no-repeat center center / cover !important;
+
+    --padding-top: 80px;
+}

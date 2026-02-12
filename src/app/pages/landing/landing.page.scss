@@ -1,0 +1,17 @@
+.title{
+    color:rgb(15, 19, 19);
+    text-align: center;
+    font-weight: 1000; 
+    font-size: 1.6rem;
+}
+.container{
+    margin-top: 65%;
+}
+ion-content {
+
+    --background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                  url('https://exciting-basket-1cebec2b8a.media.strapiapp.com/airport_f9eca3c397.webp') 
+                  no-repeat center center / cover !important;
+
+    --padding-top: 80px; 
+}
