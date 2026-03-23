@@ -1,36 +1,108 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+// Головний контейнер з адаптивними відступами
+.adaptive-wrapper {
+  padding: 5vw; // Відступи залежать від ширини екрана
+  max-width: 600px; // Обмеження для великих екранів
+  margin: 0 auto;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 4vh;
+
+  .user-info {
+    span { color: #888; font-size: 1rem; }
+    h1 { 
+      font-size: clamp(1.8rem, 8vw, 2.5rem); // Текст масштабується між 1.8 та 2.5 rem
+      font-weight: 800;
+      margin: 8px 0 0;
+      line-height: 1.1;
+    }
+  }
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+.custom-search {
+  --border-radius: 16px;
+  --background: #f4f5f8;
+  padding: 0;
+  margin-bottom: 3vh;
 }
 
-#container a {
-  text-decoration: none;
-}
+// Категорії
+.scroll-box {
+  display: flex;
+  overflow-x: auto;
+  gap: 3vw;
+  padding-bottom: 10px;
+  &::-webkit-scrollbar { display: none; }
 
-ion-content {
+  .cat-pill {
+    min-width: 22vw; // Ширина залежить від екрана
+    max-width: 100px;
+    aspect-ratio: 1 / 1.1; // Зберігає пропорції картки
+    background: #f8f9fa;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     
-  --background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
-                url('https://www.cestee.com/images/15/09/151509-2560.jpeg') 
-                no-repeat center center / cover !important;
+    ion-icon { font-size: 1.5rem; }
+    p { font-size: 0.8rem; font-weight: 600; margin: 5px 0 0; }
 
-  --padding-top: 80px;
+    &.active {
+      background: #19a9fc;
+      color: white;
+      box-shadow: 0 10px 20px rgba(25, 169, 252, 0.3);
+    }
+  }
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4vh 0 2vh;
+  h2 { font-size: 1.3rem; font-weight: 700; }
+  a { text-decoration: none; color: #19a9fc; font-weight: 600; }
+}
+
+// Картки напрямків
+.dest-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 4vw;
+  &::-webkit-scrollbar { display: none; }
+
+  .dest-card {
+    min-width: 65vw; // Картка займає 65% ширини екрана
+    max-width: 300px;
+    
+    .image-holder {
+      position: relative;
+      height: 25vh; // Висота залежить від висоти екрана
+      border-radius: 25px;
+      overflow: hidden;
+      
+      img { width: 100%; height: 100%; object-fit: cover; }
+      
+      .price-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: white;
+        padding: 6px 14px;
+        border-radius: 14px;
+        font-weight: 800;
+        font-size: 0.9rem;
+      }
+    }
+
+    .card-info {
+      padding: 10px 5px;
+      h3 { margin: 0; font-weight: 700; }
+      p { margin: 2px 0 0; color: #888; font-size: 0.9rem; }
+    }
+  }
 }

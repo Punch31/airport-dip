@@ -1,20 +1,16 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-
 import { IonicModule } from '@ionic/angular';
-
 import { LandingPageRoutingModule } from './landing-routing.module';
-
 import { LandingPage } from './landing.page';
 
 @NgModule({
   imports: [
     CommonModule,
-    FormsModule,
     IonicModule,
-    LandingPageRoutingModule
+    LandingPageRoutingModule,
+    LandingPage // LandingPage должен быть ТОЛЬКО ТУТ
   ],
-  declarations: [LandingPage]
+  declarations: [] // ПРОВЕРЬ, ЧТОБЫ ТУТ БЫЛО ПУСТО (БЕЗ LandingPage)
 })
 export class LandingPageModule {}

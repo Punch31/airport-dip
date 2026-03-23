@@ -1,14 +1,19 @@
-
-
 <ion-content [fullscreen]="true">
-  <div class="container">
-    <ion-img src="assets/icon/bg.png"/>
-    <ion-title class="title">Explore the world</ion-title>
+  <div class="main-wrapper">
+    
+    <div class="image-section">
+      <img src="assets/icon/favicon.png" alt="Airport"> </div>
+
+    <div class="text-section">
+      <h1>Explore the world</h1>
+      <p>Welcome to our airport app</p>
+    </div>
+
+    <div class="button-section">
+     <ion-button routerLink="/login" routerDirection="forward" class="next-btn">
+  <ion-icon slot="icon-only" name="arrow-forward-outline"></ion-icon>
+</ion-button>
+    </div>
+
   </div>
- 
-<ion-fab vertical="bottom" horizontal="end" style="margin-bottom:30px ;">
-  <ion-fab-button [routerLink]="['/login']">
-    <ion-icon name="chevron-forward"></ion-icon>
-  </ion-fab-button>
-</ion-fab>
 </ion-content>

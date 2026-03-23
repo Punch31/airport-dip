@@ -15,3 +15,69 @@ ion-content {
 
     --padding-top: 80px; 
 }
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Это заставит картинку вписываться в экран, не растягивая его */
+}
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.image-box {
+  width: 100%;
+  flex: 1; /* Занимает всё свободное место, не толкая кнопку вниз */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    max-width: 100%;
+    max-height: 80vh; /* Ограничиваем высоту, чтобы не вылетала */
+    object-fit: contain;
+  }
+}
+
+.next-btn {
+  margin-bottom: 40px;
+  --border-radius: 50%; /* Сделает кнопку круглой, если нужно */
+  width: 60px;
+  height: 60px;
+}
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between; // Расталкивает блоки по краям
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.image-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  img {
+    max-height: 50vh;
+    width: auto;
+    object-fit: contain;
+  }
+}
+
+.text-section {
+  margin: 20px 0;
+  h1 { font-weight: bold; font-size: 2rem; }
+}
+
+.button-section {
+  ion-button {
+    --color: #3880ff;
+    width: 80px;
+    height: 80px;
+  }
+}

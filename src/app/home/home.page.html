@@ -1,20 +1,71 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
-
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="adaptive-wrapper">
+    
+    <header class="main-header">
+      <div class="user-info">
+        <span>Hi, Dmytro! 👋</span>
+        <h1>Where are you <br> flying today?</h1>
+      </div>
+      <ion-button fill="clear" class="notification-btn">
+        <ion-icon name="notifications-outline"></ion-icon>
+      </ion-button>
+    </header>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <div class="search-container">
+      <ion-searchbar placeholder="Search flights..." mode="ios" class="custom-search"></ion-searchbar>
+    </div>
+
+    <section class="categories-section">
+      <div class="scroll-box">
+        <div class="cat-pill active">
+          <ion-icon name="airplane"></ion-icon>
+          <p>Flights</p>
+        </div>
+        <div class="cat-pill">
+          <ion-icon name="bed-outline"></ion-icon>
+          <p>Hotels</p>
+        </div>
+        <div class="cat-pill">
+          <ion-icon name="car-outline"></ion-icon>
+          <p>Cars</p>
+        </div>
+        <div class="cat-pill">
+          <ion-icon name="restaurant-outline"></ion-icon>
+          <p>Food</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations-section">
+      <div class="section-title">
+        <h2>Popular Destinations</h2>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="dest-scroll">
+        <div class="dest-card">
+          <div class="image-holder">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=500" alt="Paris">
+            <span class="price-badge">$120</span>
+          </div>
+          <div class="card-info">
+            <h3>Paris</h3>
+            <p>France</p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <div class="image-holder">
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=500" alt="Rome">
+            <span class="price-badge">$95</span>
+          </div>
+          <div class="card-info">
+            <h3>Rome</h3>
+            <p>Italy</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </div>
 </ion-content>
